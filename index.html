@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizza Restaurant UI</title>
+    <link rel="Stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="brand">Pizza Hut</div>
+      <div class="links">
+        <ul>
+          <li><a href="#">ABOUT US</a></li>
+          <li><a href="#">MENU</a></li>
+          <li><a href="#">BLOGS</a></li>
+          <li><a href="#">TESTIMONY</a></li>
+          <li><a href="#">FIND US</a></li>
+          <li><a href="#">Our TEAM</a></li>
+        </ul>
+      </div>
+      <div class="social-icons">
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </nav>
+
+
+  <section class="hero">
+    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Pizza" class="hero-img">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h1>Craving for a <br> chessy pizza?</h1>
+        <div class="underline"></div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus ac placerat dui. Vestibulum ut felis et lorem porta congue vitae nec turpis. Aliquam quis leo at nunc tempor faucibus et ac massa.</p>
+    </div>
+</section>
+
+
+
+
+
+<!-- ABOUT US SECTION -->
+<section class="about" id="about">
+    <h2 class="section-title">ABOUT US</h2>
+    <div class="title-line"></div>
+
+    <div class="about-container">
+        <div class="about-text">
+            <div class="text-line"></div>
+            <p>
+                Hum fresh dough aur best quality ingredients se har pizza ko freshly bake karte hain. 
+                Hamara goal hai ki aapko har bite mein authentic taste aur garma-garam cheese ka mazaa mile.
+            </p>
+        </div>
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80" alt="Making Pizza Dough">
+        </div>
+    </div>
+</section>
+
+<!-- MENU SECTION -->
+<section class="menu" id="menu">
+    <h2 class="section-title">MENU</h2>
+    <div class="title-line"></div>
+    <p class="menu-intro">
+        Explore karein hamari fresh pizzas, garlic breads aur desserts ki wide range—bilkul balanced cheese aur spices ke saath.
+    </p>
+
+    <div class="menu-grid">
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=400&q=80" alt="Pizza">
+            <div class="menu-details">
+                <h3>MARGHERITA PIZZA</h3>
+                <p>Fresh tomato sauce, mozzarella cheese aur basil leaves ke saath classic pizza.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=400&q=80" alt="Pizza">
+            <div class="menu-details">
+                <h3>FARMHOUSE PIZZA</h3>
+                <p>Onion, capsicum, mushroom aur fresh tomatoes ki loaded toppings.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=400&q=80" alt="Pizza">
+            <div class="menu-details">
+                <h3>PEPPY PANEER</h3>
+                <p>Spiced paneer, crisp capsicum aur red paprika ka spicy combination.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1548369937-47519962c11a?auto=format&fit=crop&w=400&q=80" alt="Pizza">
+            <div class="menu-details">
+                <h3>CHEESE BURST</h3>
+                <p>Extra liquid cheese se bhara hua soft aur crispy crust.</p>
+            </div>
+        </div>
+
+     <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=400&q=80" alt="Pizza">
+            <div class="menu-details">
+                <h3>PEPPY PANEER</h3>
+                <p>Spiced paneer, crisp capsicum aur red paprika ka spicy combination.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1548369937-47519962c11a?auto=format&fit=crop&w=400&q=80" alt="Pizza">
+            <div class="menu-details">
+                <h3>CHEESE BURST</h3>
+                <p>Extra liquid cheese se bhara hua soft aur crispy crust.</p>
+            </div>
+        </div>
+     </div>
+</section>
+
+
+
+
+
+
+<!-- CAROUSEL SECTION -->
+<section class="carousel-section">
+    <div class="carousel">
+        <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+        
+        <div class="slides">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=80" class="slide active" alt="Pizza 1">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1000&q=80" class="slide" alt="Pizza 2">
+            <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=1000&q=80" class="slide" alt="Pizza 3">
+        </div>
+
+        <button class="next" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+    
+    <div class="dots">
+        <span class="dot active" onclick="currentSlide(0)"></span>
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+    </div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section class="gallery" id="gallery">
+    <h2 class="section-title">GALLERY</h2>
+    <div class="title-line"></div>
+
+    <div class="gallery-grid">
+        <!-- Left badi image -->
+        <div class="gallery-main">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" alt="Main Pizza">
+        </div>
+
+        <!-- Middle column (3 chhoti images) -->
+        <div class="gallery-col">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=400&q=80" alt="Pizza">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80" alt="Salad">
+            <img src="https://images.unsplash.com/photo-1548369937-47519962c11a?auto=format&fit=crop&w=400&q=80" alt="Garlic Bread">
+        </div>
+
+        <!-- Right column (2 images) -->
+        <div class="gallery-col right-col">
+            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=400&q=80" alt="Dough">
+            <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=400&q=80" alt="Drinks">
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+<!-- FIND US SECTION -->
+<section class="find-us" id="find-us">
+    <h2 class="section-title">FIND US</h2>
+    <div class="title-line"></div>
+
+    <div class="find-container">
+        <div class="find-info">
+            <p class="find-desc">
+                Humse milne ya fresh pizza enjoy karne ke liye hamare restaurant par zaroor aayein. 
+                Neeche diye gaye address ya phone number par aap table book ya order kar sakte hain.
+            </p>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Location XYZ, XYZ Colony, Delhi</span>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                    <p>123-456-789</p>
+                    <p>987-654-321</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="find-map">
+            <!-- Google Maps Embed -->
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224346.54004883842!2d77.04417347155065!3d28.52725273882469!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x52c2b7494e204dce!2sNew%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                width="100%" 
+                height="300" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER SECTION -->
+<footer class="footer">
+    <div class="footer-left">
+        <i class="fa-solid fa-utensils footer-icon"></i>
+    </div>
+
+    <div class="footer-right">
+        <div class="contact-item">
+            <i class="fa-regular fa-envelope"></i>
+            <span>mailid@gmail.com</span>
+        </div>
+
+        <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+                <p>123-456-789</p>
+                <p>987-654-321</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+
+
+  </body>
+</html>
